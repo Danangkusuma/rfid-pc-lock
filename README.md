@@ -62,3 +62,6 @@ Langkah penggunaan:
 - File `config.h` dikecualikan melalui `.gitignore` agar kata sandi dan UID kartu asli tidak terunggah ke repositori publik.
 - Fitur *auto-lock* tersedia melalui konstanta `Timing::AUTO_LOCK_MS` (default `0` / nonaktif).
 - Perangkat ini hanya digunakan pada komputer milik pribadi atau dengan izin pemilik.
+
+## Lisensi
+Proyek ini menggunakan lisensi [MIT](LICENSE).
